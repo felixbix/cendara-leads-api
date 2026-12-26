@@ -2,3 +2,6 @@ fastapi[standard]
 sqlmodel
 python-dotenv
 psycopg[binary]
+email-validator
+pytest
+httpx
