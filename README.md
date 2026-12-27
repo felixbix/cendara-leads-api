@@ -1,3 +1,4 @@
+
 # CENDARA Leads REST API
 
 [![CENDARA Leads API CI](https://github.com/felixbix/cendara-leads-api/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/felixbix/cendara-leads-api/actions/workflows/ci.yml)
@@ -5,6 +6,23 @@
 A Python backend API for creating, retrieving, updating and deleting business leads. Built with FastAPI, SQLModel and PostgreSQL (Neon), the project demonstrates REST API development, request validation, database persistence, pagination, automated testing and database-aware health checks.
 
 > **Project status:** Local portfolio application. Tested locally against a Neon PostgreSQL database. It is not publicly deployed and is not production-ready for multi-user use. Authentication and authorization are not implemented.
+
+---
+
+## API Demo
+
+Watch the 1-minute 13-second demonstration of the CENDARA Leads REST API.
+
+The walkthrough showcases:
+
+- Creating a lead using POST.
+- Retrieving a lead using GET.
+- Updating lead information using PATCH.
+- Deleting a lead using DELETE.
+- Handling requests for nonexistent records.
+- Validating invalid input and returning appropriate HTTP errors.
+
+**[▶ Watch the CENDARA Leads API Demo (1:13)](docs/videos/cendara-leads-api-demo.mp4)**
 
 ---
 
@@ -152,11 +170,14 @@ cendara-leads-api/
 │       └── ci.yml
 │
 ├── docs/
-│   └── images/
-│       ├── cendara-api-swagger.png
-│       ├── cendara-api-create.png
-│       ├── cendara-api-patch-response.png
-│       └── cendara-api-validation.png
+│   ├── images/
+│   │   ├── cendara-api-swagger.png
+│   │   ├── cendara-api-create.png
+│   │   ├── cendara-api-patch-response.png
+│   │   └── cendara-api-validation.png
+│   │
+│   └── videos/
+│       └── cendara-leads-api-demo.mp4
 │
 ├── tests/
 │   └── test_main.py
@@ -292,7 +313,7 @@ The current implementation is a portfolio demonstration, not a production-ready 
 - The API has not been deployed to a public hosting provider.
 - Real customer information should not be submitted to this demonstration API.
 
-Database credentials and other secrets must be stored in environment variables and must never be committed to the repository.
+Database credentials and other secrets must be stored in environment variables and must never be committed to Git.
 
 ## Future Improvements
 
@@ -305,3 +326,11 @@ Database credentials and other secrets must be stored in environment variables a
 - Deploy a secured demonstration environment.
 
 ## Author
+
+**Felix Edinoh**
+
+AI Automation Builder | Backend and AI Systems Development
+
+GitHub: https://github.com/felixbix
+
+Portfolio: https://felixbix.github.io/
